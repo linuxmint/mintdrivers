@@ -7,11 +7,15 @@ import os
 import sys
 import apt
 import subprocess
+
 import gi
+from gi.repository import GLib
+GLib.set_prgname("mintdrivers")
+
 gi.require_version("GdkPixbuf", "2.0")
 gi.require_version("Gtk", "3.0")
 gi.require_version("XApp", "1.0")
-from gi.repository import GdkPixbuf, Gio, Gtk, XApp, GLib
+from gi.repository import GdkPixbuf, Gio, Gtk, XApp
 import aptkit.client
 import aptkit.debconf
 import aptkit.enums
