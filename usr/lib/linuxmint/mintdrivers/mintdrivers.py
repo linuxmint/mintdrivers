@@ -748,6 +748,15 @@ class Application:
     def get_drivers_async(self):
         self.apt_cache = apt.Cache()
         self.devices = detect.system_device_drivers()
+        # Ubuntu doesn't match all the Broadcom PCI IDs to broadcom-sta-dkms anymore, mint-drivers does
+        if "broadcom-sta-dkms" in subprocess.getoutput("mint-drivers"):
+            if not any("broadcom-sta-dkms" in device['drivers'] for device in self.devices.values()):
+                self.devices['broadcom'] = {
+                    'modalias': '',
+                    'vendor': 'Broadcom', 'model': 'Wifi (mintsystem)',
+                    'drivers': {
+                        'broadcom-sta-dkms': {'free': False, 'from_distro': True, 'recommended': True}}
+                    }
         if self.test_mode:
             dummy_device = {
                 'modalias': '',
