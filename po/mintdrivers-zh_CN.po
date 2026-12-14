@@ -7,127 +7,127 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2022-09-16 10:45+0100\n"
-"PO-Revision-Date: 2025-06-26 12:30+0000\n"
-"Last-Translator: Isaac Liu <Unknown>\n"
+"POT-Creation-Date: 2026-11-25 10:51+0000\n"
+"PO-Revision-Date: 2026-11-25 11:41+0000\n"
+"Last-Translator: 张鹏 <scbeta@qq.com>\n"
 "Language-Team: Chinese (Simplified) <zh_CN@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:55+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:45+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:67 generate_desktop_files:26
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:71 generate_desktop_files:26
 #: generate_desktop_files:41 usr/share/linuxmint/mintdrivers/main.ui.h:12
 msgid "Driver Manager"
 msgstr "驱动管理器"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:71
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:75
 msgid "Re_vert"
 msgstr "还原(_V)"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:73
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:77
 msgid "_Apply Changes"
 msgstr "应用更改(_A)"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:75
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:79
 msgid "_Cancel"
 msgstr "取消(_C)"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:77
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:81
 msgid "_Restart..."
 msgstr "重新启动(_R)..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:211
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:244
 msgid "Downloading drivers..."
 msgstr "正在下载驱动程序..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:213
-msgid "Installing drivers..."
-msgstr "正在安装驱动程序..."
-
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:215
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:247
 msgid "Removing drivers..."
 msgstr "正在移除驱动程序..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:217
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:249
+msgid "Installing drivers..."
+msgstr "正在安装驱动程序..."
+
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:251
 msgid "Cancelling..."
 msgstr "正在取消..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:219
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:253
 msgid "Loading cache..."
 msgstr "正在加载缓存..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:423
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:577
 msgid "This device is using the recommended driver."
 msgstr "该设备正在使用推荐的驱动。"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:424
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:578
 msgid "This device is using an alternative driver."
 msgstr "该设备正在使用备选的驱动。"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:425
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:579
 msgid "This device is using a manually-installed driver."
 msgstr "该设备正在使用手动安装的驱动。"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:426
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:580
 msgid "This device is not working."
 msgstr "该设备没有工作。"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:435
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:589
 msgid "Continue using a manually installed driver"
 msgstr "继续使用手动安装的驱动"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:468
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:667
 msgid "Version"
 msgstr "版本"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:471
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:670
 msgid "recommended"
 msgstr "推荐"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:473
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:672
 msgid "open-source"
 msgstr "开源"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:476
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:675
 msgid "requires a connection to the Internet"
 msgstr "需要连接到网络"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:500
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:699
 msgid "Do not use the device"
 msgstr "不使用此设备"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:518
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:519
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:598
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:717
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:718
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:797
 msgid "Unknown"
 msgstr "未知"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:542
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:741
 msgid "Processor"
 msgstr "处理器"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:580
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:779
 msgid "Processor microcode"
 msgstr "处理器微代码"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:642
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:838
 msgid "Do not update the CPU microcode"
 msgstr "不更新CPU微代码"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:683
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:879
 msgid "You need to restart the computer to complete the driver changes."
 msgstr "您需要重启计算机以完成驱动更改。"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:697
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:893
 #, python-format
 msgid "%(count)d proprietary driver in use."
 msgid_plural "%(count)d proprietary drivers in use."
 msgstr[0] "已使用 %(count)d 个专有驱动。"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:702
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:898
 msgid "No proprietary drivers are in use."
 msgstr "未使用专有驱动。"
 
@@ -140,9 +140,13 @@ msgstr "附加和专有驱动程序"
 msgid "Manage the drivers for your devices"
 msgstr "管理您的设备驱动程序"
 
-#: generate_desktop_files:67 usr/share/linuxmint/mintdrivers/main.ui.h:11
+#: generate_desktop_files:70 usr/share/linuxmint/mintdrivers/main.ui.h:11
 msgid "Mount installation media"
 msgstr "挂载安装介质"
+
+#: generate_desktop_files:71
+msgid "Enroll the Secure Boot signing key"
+msgstr "注册安全启动签名密钥"
 
 #: usr/share/linuxmint/mintdrivers/main.ui.h:1
 msgid "Looking for drivers"

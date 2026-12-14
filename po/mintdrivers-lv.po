@@ -7,122 +7,122 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2022-09-16 10:45+0100\n"
-"PO-Revision-Date: 2025-12-27 15:06+0000\n"
+"POT-Creation-Date: 2026-11-25 10:51+0000\n"
+"PO-Revision-Date: 2026-11-25 21:36+0000\n"
 "Last-Translator: K9 <Unknown>\n"
 "Language-Team: Latvian <lv@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2;\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:55+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:45+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 "Language: lv\n"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:67 generate_desktop_files:26
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:71 generate_desktop_files:26
 #: generate_desktop_files:41 usr/share/linuxmint/mintdrivers/main.ui.h:12
 msgid "Driver Manager"
 msgstr "Draiveru pārvaldnieks"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:71
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:75
 msgid "Re_vert"
 msgstr "_Atsaukt"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:73
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:77
 msgid "_Apply Changes"
 msgstr "_Apstiprināt izmaiņas"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:75
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:79
 msgid "_Cancel"
 msgstr "_Atcelt"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:77
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:81
 msgid "_Restart..."
 msgstr "_Restartēt..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:211
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:244
 msgid "Downloading drivers..."
 msgstr "Lejupielādē draiverus..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:213
-msgid "Installing drivers..."
-msgstr "Instalē draiverus..."
-
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:215
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:247
 msgid "Removing drivers..."
 msgstr "Noņem draiverus..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:217
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:249
+msgid "Installing drivers..."
+msgstr "Instalē draiverus..."
+
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:251
 msgid "Cancelling..."
 msgstr "Atceļ..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:219
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:253
 msgid "Loading cache..."
 msgstr "Kešatmiņas ielāde..."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:423
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:577
 msgid "This device is using the recommended driver."
 msgstr "Šī ierīce izmanto ieteicamo draiveri."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:424
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:578
 msgid "This device is using an alternative driver."
 msgstr "Šī ierīce izmanto alternatīvo draiveri."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:425
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:579
 msgid "This device is using a manually-installed driver."
 msgstr "Šī ierīce izmanto manuāli instalētu draiveri."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:426
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:580
 msgid "This device is not working."
 msgstr "Šī ierīce nedarbojas."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:435
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:589
 msgid "Continue using a manually installed driver"
 msgstr "Turpini izmantot manuāli instalētu draiveri"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:468
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:667
 msgid "Version"
 msgstr "Versija"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:471
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:670
 msgid "recommended"
 msgstr "ieteiktais"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:473
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:672
 msgid "open-source"
 msgstr "atklātā pirmkoda"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:476
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:675
 msgid "requires a connection to the Internet"
 msgstr "nepieciešams savienojums ar internetu"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:500
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:699
 msgid "Do not use the device"
 msgstr "Nelietot ierīci"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:518
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:519
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:598
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:717
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:718
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:797
 msgid "Unknown"
 msgstr "Nezināms"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:542
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:741
 msgid "Processor"
 msgstr "Procesors"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:580
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:779
 msgid "Processor microcode"
 msgstr "Procesora mikrokods"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:642
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:838
 msgid "Do not update the CPU microcode"
 msgstr "Neatjaunināt CPU mikrokodu"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:683
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:879
 msgid "You need to restart the computer to complete the driver changes."
 msgstr "Lai pabeigtu draivera izmaiņas, ir jārestartē dators."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:697
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:893
 #, python-format
 msgid "%(count)d proprietary driver in use."
 msgid_plural "%(count)d proprietary drivers in use."
@@ -130,7 +130,7 @@ msgstr[0] "tiek izmantots %(count)d patentēts draiveris."
 msgstr[1] "tiek izmantoti %(count)d patentēti draiveri."
 msgstr[2] "tiek izmantoti %(count)d patentētu draiveru."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:702
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:898
 msgid "No proprietary drivers are in use."
 msgstr "Netiek izmantoti īpašniekprogrammatūras draiveri."
 
@@ -143,9 +143,13 @@ msgstr "Papildu un patentēti draiveri"
 msgid "Manage the drivers for your devices"
 msgstr "Pārvaldi savu ierīču draiverus"
 
-#: generate_desktop_files:67 usr/share/linuxmint/mintdrivers/main.ui.h:11
+#: generate_desktop_files:70 usr/share/linuxmint/mintdrivers/main.ui.h:11
 msgid "Mount installation media"
 msgstr "Montēt instalācijas datu nesēju"
+
+#: generate_desktop_files:71
+msgid "Enroll the Secure Boot signing key"
+msgstr "Reģistrēt drošās sāknēšanas (Secure Boot) parakstīšanas atslēgu"
 
 #: usr/share/linuxmint/mintdrivers/main.ui.h:1
 msgid "Looking for drivers"

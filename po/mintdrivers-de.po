@@ -7,129 +7,129 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2022-09-16 10:45+0100\n"
-"PO-Revision-Date: 2022-09-19 12:41+0000\n"
+"POT-Creation-Date: 2026-11-25 10:51+0000\n"
+"PO-Revision-Date: 2026-12-04 22:32+0000\n"
 "Last-Translator: Tobias Bannert <tobannert@gmail.com>\n"
 "Language-Team: German <de@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:55+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:45+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:67 generate_desktop_files:26
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:71 generate_desktop_files:26
 #: generate_desktop_files:41 usr/share/linuxmint/mintdrivers/main.ui.h:12
 msgid "Driver Manager"
 msgstr "Treiberverwaltung"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:71
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:75
 msgid "Re_vert"
 msgstr "_Zurücksetzen"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:73
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:77
 msgid "_Apply Changes"
 msgstr "_Änderungen anwenden"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:75
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:79
 msgid "_Cancel"
 msgstr "_Abbrechen"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:77
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:81
 msgid "_Restart..."
 msgstr "_Neustarten …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:211
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:244
 msgid "Downloading drivers..."
 msgstr "Treiber werden heruntergeladen …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:213
-msgid "Installing drivers..."
-msgstr "Treiber werden installiert …"
-
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:215
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:247
 msgid "Removing drivers..."
 msgstr "Treiber werden entfernt …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:217
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:249
+msgid "Installing drivers..."
+msgstr "Treiber werden installiert …"
+
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:251
 msgid "Cancelling..."
 msgstr "Wird abgebrochen …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:219
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:253
 msgid "Loading cache..."
 msgstr "Zwischenspeicher wird geladen …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:423
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:577
 msgid "This device is using the recommended driver."
 msgstr "Dieses Gerät benutzt den empfohlenen Treiber."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:424
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:578
 msgid "This device is using an alternative driver."
 msgstr "Dieses Gerät benutzt einen alternativen Treiber."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:425
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:579
 msgid "This device is using a manually-installed driver."
 msgstr "Dieses Gerät verwendet einen manuell installierten Treiber."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:426
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:580
 msgid "This device is not working."
 msgstr "Dieses Gerät funktioniert nicht."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:435
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:589
 msgid "Continue using a manually installed driver"
 msgstr "Weiterhin einen manuell installierten Treiber verwenden"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:468
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:667
 msgid "Version"
 msgstr "Version"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:471
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:670
 msgid "recommended"
 msgstr "empfohlen"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:473
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:672
 msgid "open-source"
 msgstr "quelloffen"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:476
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:675
 msgid "requires a connection to the Internet"
 msgstr "benötigt eine Verbindung zum Internet"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:500
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:699
 msgid "Do not use the device"
 msgstr "Dieses Gerät nicht verwenden"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:518
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:519
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:598
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:717
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:718
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:797
 msgid "Unknown"
 msgstr "Unbekannt"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:542
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:741
 msgid "Processor"
 msgstr "Prozessor"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:580
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:779
 msgid "Processor microcode"
 msgstr "Prozessormikrocode"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:642
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:838
 msgid "Do not update the CPU microcode"
 msgstr "Nicht den Prozessormikrocode aktualisieren"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:683
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:879
 msgid "You need to restart the computer to complete the driver changes."
 msgstr ""
 "Sie müssen den Rechner neu starten, um die Treiberänderungen abzuschließen."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:697
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:893
 #, python-format
 msgid "%(count)d proprietary driver in use."
 msgid_plural "%(count)d proprietary drivers in use."
 msgstr[0] "%(count)d proprietärer Treiber in Verwendung."
 msgstr[1] "%(count)d proprietäre Treiber in Verwendung."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:702
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:898
 msgid "No proprietary drivers are in use."
 msgstr "Es werden keine proprietären Treiber verwendet."
 
@@ -142,9 +142,13 @@ msgstr "Zusätzliche und proprietäre Treiber"
 msgid "Manage the drivers for your devices"
 msgstr "Die Treiber für Ihre Geräte verwalten"
 
-#: generate_desktop_files:67 usr/share/linuxmint/mintdrivers/main.ui.h:11
+#: generate_desktop_files:70 usr/share/linuxmint/mintdrivers/main.ui.h:11
 msgid "Mount installation media"
 msgstr "Insatllationsmedium einhängen"
+
+#: generate_desktop_files:71
+msgid "Enroll the Secure Boot signing key"
+msgstr "Den Secure-Boot-Signierschlüssel registrieren"
 
 #: usr/share/linuxmint/mintdrivers/main.ui.h:1
 msgid "Looking for drivers"

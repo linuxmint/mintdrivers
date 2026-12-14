@@ -7,128 +7,128 @@ msgid ""
 msgstr ""
 "Project-Id-Version: linuxmint\n"
 "Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
-"POT-Creation-Date: 2022-09-16 10:45+0100\n"
-"PO-Revision-Date: 2024-09-11 17:13+0000\n"
+"POT-Creation-Date: 2026-11-25 10:51+0000\n"
+"PO-Revision-Date: 2026-12-02 07:08+0000\n"
 "Last-Translator: Alan Mortensen <oversaet@proton.me>\n"
 "Language-Team: Danish <da@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Launchpad-Export-Date: 2026-11-24 11:55+0000\n"
-"X-Generator: Launchpad (build 012091084314157d19ae714f55ef4c582ff0feb5)\n"
+"X-Launchpad-Export-Date: 2026-12-14 12:45+0000\n"
+"X-Generator: Launchpad (build f0ec40ff678377d166ab3b4f3cbe1631738a6d91)\n"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:67 generate_desktop_files:26
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:71 generate_desktop_files:26
 #: generate_desktop_files:41 usr/share/linuxmint/mintdrivers/main.ui.h:12
 msgid "Driver Manager"
 msgstr "Driverhåndtering"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:71
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:75
 msgid "Re_vert"
 msgstr "_Fortryd"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:73
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:77
 msgid "_Apply Changes"
 msgstr "_Gennemfør ændringer"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:75
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:79
 msgid "_Cancel"
 msgstr "_Annullér"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:77
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:81
 msgid "_Restart..."
 msgstr "_Genstart …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:211
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:244
 msgid "Downloading drivers..."
 msgstr "Downloader drivere …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:213
-msgid "Installing drivers..."
-msgstr "Installerer drivere …"
-
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:215
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:247
 msgid "Removing drivers..."
 msgstr "Fjerner drivere …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:217
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:249
+msgid "Installing drivers..."
+msgstr "Installerer drivere …"
+
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:251
 msgid "Cancelling..."
 msgstr "Annullerer …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:219
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:253
 msgid "Loading cache..."
 msgstr "Indlæser cache …"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:423
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:577
 msgid "This device is using the recommended driver."
 msgstr "Denne enhed bruger den anbefalede driver."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:424
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:578
 msgid "This device is using an alternative driver."
 msgstr "Denne enhed bruger en alternativ driver."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:425
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:579
 msgid "This device is using a manually-installed driver."
 msgstr "Denne enhed bruger en driver, som er installeret manuelt."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:426
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:580
 msgid "This device is not working."
 msgstr "Denne enhed virker ikke."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:435
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:589
 msgid "Continue using a manually installed driver"
 msgstr "Fortsæt med at bruge en driver, som er installeret manuelt"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:468
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:667
 msgid "Version"
 msgstr "Version"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:471
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:670
 msgid "recommended"
 msgstr "anbefalet"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:473
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:672
 msgid "open-source"
 msgstr "open source"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:476
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:675
 msgid "requires a connection to the Internet"
 msgstr "kræver en internetforbindelse"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:500
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:699
 msgid "Do not use the device"
 msgstr "Anvend ikke enheden"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:518
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:519
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:598
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:717
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:718
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:797
 msgid "Unknown"
 msgstr "Ukendt"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:542
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:741
 msgid "Processor"
 msgstr "Processor"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:580
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:779
 msgid "Processor microcode"
 msgstr "Processormikrokode"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:642
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:838
 msgid "Do not update the CPU microcode"
 msgstr "Opdatér ikke CPU-mikrokoden"
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:683
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:879
 msgid "You need to restart the computer to complete the driver changes."
 msgstr "Du skal genstarte computeren for at fuldføre driverændringerne."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:697
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:893
 #, python-format
 msgid "%(count)d proprietary driver in use."
 msgid_plural "%(count)d proprietary drivers in use."
 msgstr[0] "%(count)d proprietær driver i brug."
 msgstr[1] "%(count)d proprietære drivere i brug."
 
-#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:702
+#: usr/lib/linuxmint/mintdrivers/mintdrivers.py:898
 msgid "No proprietary drivers are in use."
 msgstr "Der er ingen proprietære drivere i brug."
 
@@ -141,9 +141,13 @@ msgstr "Yderligere og proprietære drivere"
 msgid "Manage the drivers for your devices"
 msgstr "Håndtér driverne til dine enheder"
 
-#: generate_desktop_files:67 usr/share/linuxmint/mintdrivers/main.ui.h:11
+#: generate_desktop_files:70 usr/share/linuxmint/mintdrivers/main.ui.h:11
 msgid "Mount installation media"
 msgstr "Montér installationsmedie"
+
+#: generate_desktop_files:71
+msgid "Enroll the Secure Boot signing key"
+msgstr "Registrér Sikker opstart-nøglen"
 
 #: usr/share/linuxmint/mintdrivers/main.ui.h:1
 msgid "Looking for drivers"
