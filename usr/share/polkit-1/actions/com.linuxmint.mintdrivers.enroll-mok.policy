@@ -8,6 +8,46 @@
   <vendor_url>https://linuxmint.com/</vendor_url>
   <action id="com.linuxmint.mintdrivers.enroll-mok">
 <message>Enroll the Secure Boot signing key</message>
+<message xml:lang="bg">Регистрирайте ключа за подписване на Secure Boot</message>
+<message xml:lang="ca">Registra la clau de Secure Boot</message>
+<message xml:lang="ca@valencia">Registra la clau de Secure Boot</message>
+<message xml:lang="cs">Zaregistrovat podpisový klíč pro Secure Boot</message>
+<message xml:lang="cy">Cofrestru'r allwedd llofnodi Cychwyn Diogel</message>
+<message xml:lang="da">Registrér Sikker opstart-nøglen</message>
+<message xml:lang="de">Den Secure-Boot-Signierschlüssel registrieren</message>
+<message xml:lang="el">Καταχώριση του κλειδιού υπογραφής για το Secure Boot</message>
+<message xml:lang="eo">Enskribi la sekuran praŝargan subskriban ŝlosilon</message>
+<message xml:lang="es">Registrar la clave de firma de Secure Boot</message>
+<message xml:lang="eu">Erregistratu Secure Boot sinatzeko gakoa</message>
+<message xml:lang="fi">Rekisteröi Secure Boot -allekirjoitusavain</message>
+<message xml:lang="fr">Enregistrer la clé de signature de l’amorçage sécurisé (Secure Boot)</message>
+<message xml:lang="fr_CA">Enregistrer la clé de signature de l’amorçage sécurisé (Secure Boot)</message>
+<message xml:lang="he">רישום מפתח החתימה של אתחול מאובטח (Secure Boot)</message>
+<message xml:lang="hr">Upiši ključ za potpis Secure Boot</message>
+<message xml:lang="hu">Secure Boot aláírókulcs regisztrálása</message>
+<message xml:lang="is">Settu inn Secure Boot undirritunarlykilinn</message>
+<message xml:lang="it">Registra la chiave di firma di Secure Boot</message>
+<message xml:lang="ja">セキュアブートの署名鍵を登録</message>
+<message xml:lang="ko">보안 부팅 서명 키 등록</message>
+<message xml:lang="lv">Reģistrēt drošās sāknēšanas (Secure Boot) parakstīšanas atslēgu</message>
+<message xml:lang="nl">Neem ook de ondertekeningssleutel voor Secure Boot mee</message>
+<message xml:lang="nn">Registrer signeringsnøkkelen for sikker oppstart</message>
+<message xml:lang="oc">Enregistrar la clau de signatura de l’amorçatge securizat (Secure Boot)</message>
+<message xml:lang="pl">Zarejestruj klucz podpisu Secure Boot</message>
+<message xml:lang="pt">Registar a chave de assinatura do Arranque Seguro</message>
+<message xml:lang="pt_BR">Registre a chave de assinatura do Secure Boot</message>
+<message xml:lang="ro">Înrolează cheia de semnare Secure Boot</message>
+<message xml:lang="ru">Зарегистрировать ключ подписи Secure Boot</message>
+<message xml:lang="sk">Zaregistrujte podpisový kľúč Secure Boot</message>
+<message xml:lang="sl">Vpišite podpisni ključ za varni zagon</message>
+<message xml:lang="sr">Укључи кључ потписа Безбедног подизања система</message>
+<message xml:lang="sr@latin">Укључи кључ потписа Безбедног подизања система</message>
+<message xml:lang="sv">Registrera signeringsnyckeln för Secure Boot</message>
+<message xml:lang="tr">Secure Boot imza anahtarını kaydedin</message>
+<message xml:lang="ug">بىخەتەر قوزغىتىش ئىمزالىق ئاچقۇچنى تىزىملىتىدۇ</message>
+<message xml:lang="uk">Додати ключ підпису для Secure Boot</message>
+<message xml:lang="zh_CN">注册安全启动签名密钥</message>
+<message xml:lang="zh_TW">註冊安全開機簽名金鑰</message>
 
     <icon_name>mintdrivers</icon_name>
     <defaults>
