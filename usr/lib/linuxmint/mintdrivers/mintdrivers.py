@@ -105,6 +105,7 @@ class Application:
 
         self.needs_restart = False
         self.needs_broadcom_reload = False
+        self.needs_nvidia_uefi_safeguard = False
         self.live_mode = False
 
         # The aptkit transaction currently running, if any
@@ -332,6 +333,9 @@ class Application:
         if self.needs_broadcom_reload:
             print("Reloading Broadcom modules")
             subprocess.call(["sudo", "mintdrivers-load-broadcom-modules"])
+        if self.needs_nvidia_uefi_safeguard:
+            print("Staging an X11 session for the NVIDIA driver")
+            subprocess.call(["sudo", "mintdrivers-nvidia-uefi-safeguard"])
         self.needs_restart = (not errors)
         self.progress_bar.set_visible(False)
         self.apt_cache = apt.Cache()
@@ -426,6 +430,11 @@ class Application:
         except Exception as e:
             self.on_driver_changes_run_error(e)
 
+    def is_nvidia_driver_without_fbdev(self, pkg):
+        # nvidia-drm enables fbdev console takeover by default from the 570 series
+        match = re.match(r"nvidia-driver-(\d+)", pkg.shortname)
+        return match is not None and int(match.group(1)) < 570
+
     def on_driver_changes_apply(self, button):
         installs = []
         removals = []
@@ -437,6 +446,8 @@ class Application:
                 installs.append(pkg.name)
                 if pkg.shortname == "broadcom-sta-dkms":
                     self.needs_broadcom_reload = True
+                if self.is_nvidia_driver_without_fbdev(pkg):
+                    self.needs_nvidia_uefi_safeguard = True
 
         if len(removals) > 0:
             self.pending_installs = installs

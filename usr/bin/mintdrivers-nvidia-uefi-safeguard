@@ -1,0 +1,42 @@
+#!/usr/bin/python3
+
+# Stages an X11 session for LightDM on a UEFI machine.
+#
+# Driver Manager runs this after it installs an NVIDIA driver older than the 570 series.
+# Such a driver has no fbdev console takeover by default. It leaves the EFI framebuffer
+# in place, and a Wayland session stays black until a VT switch.
+# Wayland stays selectable at the login screen. Delete the drop-in to undo this.
+#
+# NVIDIA enables fbdev by default from the 570 series (README, chapter 8, Common Problems):
+# https://download.nvidia.com/XFree86/Linux-x86_64/570.124.04/README/commonproblems.html
+
+import os
+import sys
+
+DROP_IN = "/etc/lightdm/lightdm.conf.d/99-mintdrivers-nvidia-x11.conf"
+XSESSIONS = "/usr/share/xsessions"
+PREFERRED = ["plasma", "cinnamon", "xfce", "gnome-xorg", "mate", "lxqt"]
+
+if not os.path.isdir("/sys/firmware/efi"):
+    sys.exit(0)
+
+if os.path.basename(os.path.realpath("/etc/systemd/system/display-manager.service")) != "lightdm.service":
+    sys.exit(0)
+
+installed = []
+if os.path.isdir(XSESSIONS):
+    installed = sorted(name[: -len(".desktop")] for name in os.listdir(XSESSIONS) if name.endswith(".desktop"))
+session = next((name for name in PREFERRED if name in installed), installed[0] if installed else None)
+if session is None:
+    sys.exit(0)
+
+os.makedirs(os.path.dirname(DROP_IN), exist_ok=True)
+with open(DROP_IN, "w") as f:
+    f.write(f"""# Staged by mintdrivers-nvidia-uefi-safeguard.
+# The installed NVIDIA driver has no fbdev console takeover, so a Wayland session stays black on UEFI.
+# Delete this file once you use a driver from the 570 series or newer.
+[Seat:*]
+user-session={session}
+autologin-session={session}
+""")
+print(f"Staged the X11 session '{session}' in {DROP_IN}")
